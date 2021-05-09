@@ -4,4 +4,6 @@
 2. Download nop source code, replace all code.
 3. Remove unneeded source files.
 4. Resolve .gitignore.
-3. Remove all unneeded plugins (dotnet sln remove).
+5. Remove all unneeded plugins (dotnet sln remove).
+6. Place App_Data files (appsettings.json, dataSettings.json, plugins.json)
+7. Run locally (having it convert over current DB), confirm startup.
