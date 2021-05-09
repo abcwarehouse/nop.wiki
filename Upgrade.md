@@ -6,4 +6,6 @@
 4. Resolve .gitignore.
 5. Remove all unneeded plugins (dotnet sln remove).
 6. Place App_Data files (appsettings.json, dataSettings.json, plugins.json)
-7. Run locally (having it convert over current DB), confirm startup.
+7. Run locally (having it convert over current DB), confirm startup and DB migrations.
+8. Add SevenSpikes theme, needed plugins, confirm startup and DB migrations.
+9. Check into branch.
