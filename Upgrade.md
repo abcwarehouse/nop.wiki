@@ -9,3 +9,11 @@
 7. Run locally (having it convert over current DB), confirm startup and DB migrations.
 8. Add SevenSpikes theme, needed plugins, confirm startup and DB migrations.
 9. Check into branch.
+
+## Upgrading Plugin
+
+1. Copy Plugin from old source.
+2. Update runtime in `.csproj`, version in `plugin.json`.
+3. Add to solution. (`dotnet sln add`)
+4. Build project, find compilation errors.
+5. Fix compilation errors.
