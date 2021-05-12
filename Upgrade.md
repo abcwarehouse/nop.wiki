@@ -47,5 +47,5 @@
     * Misc/
     * Resources/
     * SiteOnTime.xml
-9. Turn on App Pool (May need to copy DLLs from Plugins/bin?)
+9. Restart App Pool (May need to copy DLLs from Plugins/bin?)
 10. Run CatalogUpdate Process
