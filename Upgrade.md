@@ -17,3 +17,5 @@
 3. Add to solution. (`dotnet sln add`)
 4. Build project, find compilation errors.
 5. Fix compilation errors.
+6. Build, test functionality.
+7. Commit plugin to repo.
