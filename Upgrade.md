@@ -31,25 +31,21 @@
 6. Clear source, Pull down latest
 7. Run /scripts/deploy.ps1
 8. Move files from backup to newly deployed source
-    c. wwwroot/icons/icons_0/favicon.ico
-    d. wwwroot/images/uploaded/
-    e. wwwroot/payment-stripe.png
-
-    Misc/
-    Resources/
-    SiteOnTime.xml
-
-    to wwwroot
-    ==========
-    ContentAdmin/
-    bundle_images/
-    energy_guides/
-    product_images/
-    product_specs/
-    promo_banners/
-    promotion_forms/
-    rebate_images/
-    sli_art/ (look in 3.8)
-    finance/ (look in 3.8)
+    * wwwroot/icons/icons_0/favicon.ico
+    * wwwroot/images/uploaded/
+    * wwwroot/payment-stripe.png
+    * wwwroot/ContentAdmin/
+    * wwwroot/bundle_images/
+    * wwwroot/energy_guides/
+    * wwwroot/product_images/
+    * wwwroot/product_specs/
+    * wwwroot/promo_banners/
+    * wwwroot/promotion_forms/
+    * wwwroot/rebate_images/
+    * wwwroot/sli_art/
+    * wwwroot/finance/
+    * Misc/
+    * Resources/
+    * SiteOnTime.xml
 9. Turn on App Pool (May need to copy DLLs from Plugins/bin?)
 10. Run CatalogUpdate Process
