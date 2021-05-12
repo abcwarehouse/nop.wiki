@@ -30,7 +30,7 @@
 5. Backup the currently deployed source to C:/NopAbc<version>
 6. Clear source, Pull down latest
 7. Run /scripts/deploy.ps1
-8. Add App Pool to folder permissions
+8. Add App Pool to folder permissions (IIS AppPool\NopABC), give full control.
 9. Move files from backup to newly deployed source
     * wwwroot/icons/icons_0/favicon.ico
     * wwwroot/images/uploaded/
