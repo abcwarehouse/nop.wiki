@@ -23,7 +23,7 @@
 
 ## Deploying to Remote Environment
 
-1. Install .NET runtime (Hosting Bundle)
+1. Install .NET SDK, Hosting Bundle
 2. Turn off Azure Uptime, Close Store
 3. Copy current database to new database
 4. Turn off App Pool
