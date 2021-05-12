@@ -47,5 +47,8 @@
     * Misc/
     * Resources/
     * SiteOnTime.xml
+    * App_Data/dataSettings.json (change DB if needed)
+    * App_Data/appSettings.json
+    * App_Data/plugins.json
 9. Restart App Pool (May need to copy DLLs from Plugins/bin?)
 10. Run CatalogUpdate Process
