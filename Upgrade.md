@@ -15,7 +15,8 @@
 1. Copy Plugin from old source.
 2. Update runtime in `.csproj`, version in `plugin.json`.
 3. Add to solution. (`dotnet sln add`)
-4. Build project, find compilation errors.
-5. Fix compilation errors.
-6. Build, test functionality.
-7. Commit plugin to repo.
+4. Run `dotnet restore`
+5. Build project, find compilation errors.
+6. Fix compilation errors.
+7. Build, test functionality.
+8. Commit plugin to repo.
