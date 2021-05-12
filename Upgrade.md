@@ -25,7 +25,7 @@
 
 1. Install .NET runtime (Hosting Bundle)
 2. Turn off Azure Uptime, Close Store
-3. Copy current database to new database, change `dataSettings.json`
+3. Copy current database to new database
 4. Turn off App Pool
 5. Backup the currently deployed source to C:/NopAbc<version>
 6. Clear source, Pull down latest
