@@ -30,7 +30,8 @@
 5. Backup the currently deployed source to C:/NopAbc<version>
 6. Clear source, Pull down latest
 7. Run /scripts/deploy.ps1
-8. Move files from backup to newly deployed source
+8. Add App Pool to folder permissions
+9. Move files from backup to newly deployed source
     * wwwroot/icons/icons_0/favicon.ico
     * wwwroot/images/uploaded/
     * wwwroot/payment-stripe.png
@@ -50,5 +51,5 @@
     * App_Data/dataSettings.json (change DB if needed)
     * App_Data/appSettings.json
     * App_Data/plugins.json
-9. Restart App Pool (May need to copy DLLs from Plugins/bin?)
-10. Run CatalogUpdate Process
+10. Restart App Pool (May need to copy DLLs from Plugins/bin?)
+11. Run CatalogUpdate Process
