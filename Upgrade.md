@@ -20,3 +20,36 @@
 6. Fix compilation errors.
 7. Build, test functionality.
 8. Commit plugin to repo.
+
+## Deploying to Remote Environment
+
+1. Install .NET runtime (Hosting Bundle)
+2. Turn off Azure Uptime, Close Store
+3. Copy current database to new database, change `dataSettings.json`
+4. Turn off App Pool
+5. Backup the currently deployed source to C:/NopAbc<version>
+6. Clear source, Pull down latest
+7. Run /scripts/deploy.ps1
+8. Move files from backup to newly deployed source
+    c. wwwroot/icons/icons_0/favicon.ico
+    d. wwwroot/images/uploaded/
+    e. wwwroot/payment-stripe.png
+
+    Misc/
+    Resources/
+    SiteOnTime.xml
+
+    to wwwroot
+    ==========
+    ContentAdmin/
+    bundle_images/
+    energy_guides/
+    product_images/
+    product_specs/
+    promo_banners/
+    promotion_forms/
+    rebate_images/
+    sli_art/ (look in 3.8)
+    finance/ (look in 3.8)
+9. Turn on App Pool (May need to copy DLLs from Plugins/bin?)
+10. Run CatalogUpdate Process
