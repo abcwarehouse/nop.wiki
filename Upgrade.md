@@ -35,6 +35,7 @@
     * wwwroot/icons/icons_0/favicon.ico
     * wwwroot/images/uploaded/
     * wwwroot/payment-stripe.png
+    * wwwroot/Content/
     * wwwroot/ContentAdmin/
     * wwwroot/bundle_images/
     * wwwroot/energy_guides/
